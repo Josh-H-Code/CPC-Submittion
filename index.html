@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Let's Stop Climate Change</title>
+  <meta name="description" content="Learn about climate change and discover simple ways to cut carbon emissions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@800;900&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="leaf-cluster" viewBox="0 0 220 320">
+        <g transform="translate(110 320)">
+          <g transform="rotate(-62) scale(.8)"><path d="M0 0C-26-50-22-110 0-155 22-110 26-50 0 0Z" fill="#9fbfa2"/><path d="M0 0V-140" stroke="#336838" stroke-width="2" opacity=".5"/></g>
+          <g transform="rotate(62) scale(.8)"><path d="M0 0C-26-50-22-110 0-155 22-110 26-50 0 0Z" fill="#9fbfa2"/><path d="M0 0V-140" stroke="#336838" stroke-width="2" opacity=".5"/></g>
+          <g transform="rotate(-35) scale(1.1)"><path d="M0 0C-26-50-22-110 0-155 22-110 26-50 0 0Z" fill="#4f8a55"/><path d="M0 0V-140" stroke="#1f3f22" stroke-width="2" opacity=".5"/></g>
+          <g transform="rotate(35) scale(1.05)"><path d="M0 0C-26-50-22-110 0-155 22-110 26-50 0 0Z" fill="#4f8a55"/><path d="M0 0V-140" stroke="#1f3f22" stroke-width="2" opacity=".5"/></g>
+          <g transform="rotate(-8) scale(1.45)"><path d="M0 0C-26-50-22-110 0-155 22-110 26-50 0 0Z" fill="#336838"/><path d="M0 0V-140" stroke="#9fbfa2" stroke-width="2" opacity=".6"/></g>
+          <g transform="rotate(14) scale(1.25)"><path d="M0 0C-26-50-22-110 0-155 22-110 26-50 0 0Z" fill="#6fa376"/><path d="M0 0V-140" stroke="#1f3f22" stroke-width="2" opacity=".4"/></g>
+        </g>
+      </symbol>
+      <symbol id="leaf-icon" viewBox="0 0 32 32">
+        <path d="M5 28C3 14 12 4 28 4 28 20 20 29 8 27" fill="#9fbfa2"/><path d="M5 28C10 18 16 12 24 8" stroke="#1f3f22" stroke-width="2" fill="none"/>
+      </symbol>
+    </defs>
+  </svg>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="banner" role="banner">
+    <h1 class="sr-only">Let’s Stop Climate Change</h1>
+    <div class="banner__track" aria-hidden="true">
+      <div class="banner__group">
+        <span>Let’s Stop Climate Change</span><span class="dot">●</span>
+        <span>Let’s Stop Climate Change</span><span class="dot">●</span>
+        <span>Let’s Stop Climate Change</span><span class="dot">●</span>
+        <span>Let’s Stop Climate Change</span><span class="dot">●</span>
+      </div>
+      <div class="banner__group">
+        <span>Let’s Stop Climate Change</span><span class="dot">●</span>
+        <span>Let’s Stop Climate Change</span><span class="dot">●</span>
+        <span>Let’s Stop Climate Change</span><span class="dot">●</span>
+        <span>Let’s Stop Climate Change</span><span class="dot">●</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <svg class="deco deco--hero-l" aria-hidden="true" focusable="false"><use href="#leaf-cluster"/></svg>
+    <svg class="deco deco--hero-r" aria-hidden="true" focusable="false"><use href="#leaf-cluster"/></svg>
+    <button type="button" class="motion-toggle" id="motion-toggle" aria-pressed="false">Pause animations</button>
+    <h2 id="hero-title" class="hero__title">
+      Who’s <span class="warming">warming</span> up the planet?
+    </h2>
+  </section>
+
+  <main id="main" tabindex="-1">
+    <div class="main-deco" aria-hidden="true">
+      <svg class="hill hill--l" viewBox="0 0 600 200" preserveAspectRatio="none" focusable="false"><path d="M0 200V90C120 40 260 70 360 130 440 175 520 190 600 200Z" fill="#9fbfa2" opacity=".55"/><path d="M0 200V140C100 100 220 120 320 170L380 200Z" fill="#336838" opacity=".5"/></svg>
+      <svg class="hill hill--r" viewBox="0 0 600 200" preserveAspectRatio="none" focusable="false"><path d="M600 200V90C480 40 340 70 240 130 160 175 80 190 0 200Z" fill="#9fbfa2" opacity=".55"/><path d="M600 200V140C500 100 380 120 280 170L220 200Z" fill="#336838" opacity=".5"/></svg>
+      <svg class="deco deco--main-l" focusable="false"><use href="#leaf-cluster"/></svg>
+      <svg class="deco deco--main-l2" focusable="false"><use href="#leaf-cluster"/></svg>
+      <svg class="deco deco--main-r" focusable="false"><use href="#leaf-cluster"/></svg>
+      <svg class="deco deco--main-r2" focusable="false"><use href="#leaf-cluster"/></svg>
+    </div>
+    <section class="globe-section" aria-labelledby="globe-title">
+      <div class="globe-stage globe-stage--china" id="globe-stage">
+        <div class="climate-bg climate-bg--china" aria-hidden="true">
+          <div class="climate-bg__glow"></div>
+          <div class="climate-bg__haze climate-bg__haze--1"></div>
+          <div class="climate-bg__haze climate-bg__haze--2"></div>
+          <div class="climate-bg__embers"></div>
+        </div>
+        <div class="china-spotlight">
+          <div class="china-spotlight__rule" aria-hidden="true"></div>
+          <p class="china-spotlight__kicker">#1 Global Emitter</p>
+          <div class="spotlight-heading">
+            <svg class="country-flag" viewBox="0 0 60 40" aria-hidden="true" focusable="false">
+              <rect width="60" height="40" fill="#de2910"/>
+              <polygon fill="#ffde00" points="10,4.5 11.4,8.9 16,8.9 12.3,11.6 13.7,16 10,13.3 6.3,16 7.7,11.6 4,8.9 8.6,8.9"/>
+              <polygon fill="#ffde00" points="20,3 20.6,4.7 22.4,4.7 20.9,5.8 21.5,7.5 20,6.4 18.5,7.5 19.1,5.8 17.6,4.7 19.4,4.7"/>
+              <polygon fill="#ffde00" points="24,7 24.6,8.7 26.4,8.7 24.9,9.8 25.5,11.5 24,10.4 22.5,11.5 23.1,9.8 21.6,8.7 23.4,8.7"/>
+              <polygon fill="#ffde00" points="24,13 24.6,14.7 26.4,14.7 24.9,15.8 25.5,17.5 24,16.4 22.5,17.5 23.1,15.8 21.6,14.7 23.4,14.7"/>
+              <polygon fill="#ffde00" points="20,17 20.6,18.7 22.4,18.7 20.9,19.8 21.5,21.5 20,20.4 18.5,21.5 19.1,19.8 17.6,18.7 19.4,18.7"/>
+            </svg>
+            <h2 id="globe-title" class="china-spotlight__title">China</h2>
+          </div>
+          <p class="china-spotlight__desc">
+            Has the world&rsquo;s <strong>biggest carbon footprint</strong> &mdash;
+            <strong>13,180 MtCO&#8322;e</strong> (25.9% of all global emissions),
+            2.4&times; larger than the United States.
+          </p>
+          <div class="china-spotlight__actions">
+            <a href="#top-emitters" class="china-spotlight__link">See how China compares <span aria-hidden="true">&darr;</span></a>
+            <button type="button" id="focus-china" class="china-spotlight__btn focus-country-btn">Center on China</button>
+          </div>
+          <p class="globe-intro" id="globe-help">Drag, use the arrow buttons or arrow keys to rotate; use the zoom buttons or plus/minus keys to zoom. Bigger, redder dots mean higher emissions.</p>
+        </div>
+
+        <div class="globe-wrap" id="globe-wrap">
+          <canvas id="globe" class="globe-canvas" tabindex="0" role="img" aria-label="Interactive 3D globe of 2023 greenhouse gas emissions by country, starting on China. Use arrow keys to rotate and plus and minus to zoom. A data table is available below the globe." aria-describedby="globe-help"></canvas>
+          <div class="globe-rotate" role="group" aria-label="Rotate globe">
+            <button type="button" id="rot-up" class="rot-up" aria-label="Rotate up">&uarr;</button>
+            <button type="button" id="rot-left" class="rot-left" aria-label="Rotate left">&larr;</button>
+            <button type="button" id="rot-right" class="rot-right" aria-label="Rotate right">&rarr;</button>
+            <button type="button" id="rot-down" class="rot-down" aria-label="Rotate down">&darr;</button>
+          </div>
+          <div class="globe-controls" role="group" aria-label="Globe view and zoom">
+            <button type="button" id="globe-view-toggle" class="globe-view-btn" aria-pressed="false">Full globe</button>
+            <button type="button" id="zoom-in" class="zoom-in" aria-label="Zoom in">+</button>
+            <button type="button" id="zoom-out" class="zoom-out" aria-label="Zoom out">&minus;</button>
+          </div>
+          <div class="globe-tip" id="globe-tip" role="status" hidden></div>
+        </div>
+      </div>
+
+      <div class="stage-bridge" id="stage-bridge" aria-hidden="true">
+        <div class="stage-bridge__inner">
+          <span class="stage-bridge__tag stage-bridge__tag--from">#1 China &middot; 13,180 MtCO&#8322;e</span>
+          <div class="stage-bridge__track">
+            <svg class="stage-bridge__svg" viewBox="0 0 400 72" preserveAspectRatio="none">
+              <path class="stage-bridge__arc-bg" d="M 16 56 Q 200 -10 384 56" fill="none" stroke="rgba(31,63,34,0.22)" stroke-width="3" stroke-dasharray="6 6"/>
+              <path class="stage-bridge__arc" d="M 16 56 Q 200 -10 384 56" fill="none" stroke="#d9480f" stroke-width="4" stroke-linecap="round"/>
+              <circle class="stage-bridge__dot" cx="16" cy="56" r="7" fill="#c81d11" stroke="#f4efe3" stroke-width="2.5"/>
+            </svg>
+            <span class="stage-bridge__caption">Across the Pacific to #2</span>
+          </div>
+          <span class="stage-bridge__tag stage-bridge__tag--to">#2 USA &middot; 5,439 MtCO&#8322;e</span>
+        </div>
+      </div>
+
+      <div class="globe-stage globe-stage--usa" id="usa-stage" aria-labelledby="usa-title">
+        <div class="climate-bg climate-bg--usa" aria-hidden="true">
+          <div class="climate-bg__glow"></div>
+          <div class="climate-bg__haze climate-bg__haze--1"></div>
+          <div class="climate-bg__haze climate-bg__haze--2"></div>
+          <div class="climate-bg__embers"></div>
+        </div>
+        <div class="china-spotlight usa-spotlight">
+          <div class="china-spotlight__rule" aria-hidden="true"></div>
+          <p class="china-spotlight__kicker">#2 Global Emitter</p>
+          <div class="spotlight-heading">
+            <svg class="country-flag" viewBox="0 0 60 40" aria-hidden="true" focusable="false">
+              <rect width="60" height="40" fill="#ffffff"/>
+              <g fill="#b22234">
+                <rect y="0" width="60" height="3.08"/><rect y="6.15" width="60" height="3.08"/>
+                <rect y="12.31" width="60" height="3.08"/><rect y="18.46" width="60" height="3.08"/>
+                <rect y="24.62" width="60" height="3.08"/><rect y="30.77" width="60" height="3.08"/>
+                <rect y="36.92" width="60" height="3.08"/>
+              </g>
+              <rect width="26" height="21.54" fill="#3c3b6e"/>
+              <g fill="#ffffff">
+                <circle cx="4" cy="3.6" r="1.1"/><circle cx="9.5" cy="3.6" r="1.1"/><circle cx="15" cy="3.6" r="1.1"/><circle cx="20.5" cy="3.6" r="1.1"/>
+                <circle cx="6.75" cy="7.2" r="1.1"/><circle cx="12.25" cy="7.2" r="1.1"/><circle cx="17.75" cy="7.2" r="1.1"/><circle cx="23.25" cy="7.2" r="1.1"/>
+                <circle cx="4" cy="10.8" r="1.1"/><circle cx="9.5" cy="10.8" r="1.1"/><circle cx="15" cy="10.8" r="1.1"/><circle cx="20.5" cy="10.8" r="1.1"/>
+                <circle cx="6.75" cy="14.4" r="1.1"/><circle cx="12.25" cy="14.4" r="1.1"/><circle cx="17.75" cy="14.4" r="1.1"/><circle cx="23.25" cy="14.4" r="1.1"/>
+                <circle cx="4" cy="18" r="1.1"/><circle cx="9.5" cy="18" r="1.1"/><circle cx="15" cy="18" r="1.1"/><circle cx="20.5" cy="18" r="1.1"/>
+              </g>
+            </svg>
+            <h2 id="usa-title" class="china-spotlight__title usa-spotlight__title">United States</h2>
+          </div>
+          <p class="china-spotlight__desc">
+            Has the world&rsquo;s <strong>second highest carbon footprint</strong> &mdash;
+            <strong>5,439 MtCO&#8322;e</strong> (10.7% of all global emissions),
+            1.4&times; larger than third-place India.
+          </p>
+          <div class="china-spotlight__actions">
+            <a href="#top-emitters" class="china-spotlight__link">See how the USA compares <span aria-hidden="true">&darr;</span></a>
+            <button type="button" id="focus-usa" class="china-spotlight__btn focus-country-btn">Center on USA</button>
+          </div>
+          <p class="globe-intro" id="usa-globe-help">Drag, use the arrow buttons or arrow keys to rotate; use the zoom buttons or plus/minus keys to zoom. Bigger, redder dots mean higher emissions.</p>
+        </div>
+
+        <div class="globe-wrap" id="usa-globe-wrap">
+          <canvas id="usa-globe" class="globe-canvas" tabindex="0" role="img" aria-label="Interactive 3D globe of 2023 greenhouse gas emissions by country, focused on the United States. Use arrow keys to rotate and plus and minus to zoom. A data table is available below." aria-describedby="usa-globe-help"></canvas>
+          <div class="globe-rotate" role="group" aria-label="Rotate USA globe">
+            <button type="button" class="rot-up" aria-label="Rotate up">&uarr;</button>
+            <button type="button" class="rot-left" aria-label="Rotate left">&larr;</button>
+            <button type="button" class="rot-right" aria-label="Rotate right">&rarr;</button>
+            <button type="button" class="rot-down" aria-label="Rotate down">&darr;</button>
+          </div>
+          <div class="globe-controls" role="group" aria-label="USA globe view and zoom">
+            <button type="button" id="usa-view-toggle" class="globe-view-btn" aria-pressed="false">Full globe</button>
+            <button type="button" class="zoom-in" aria-label="Zoom in">+</button>
+            <button type="button" class="zoom-out" aria-label="Zoom out">&minus;</button>
+          </div>
+          <div class="globe-tip" id="usa-globe-tip" role="status" hidden></div>
+        </div>
+      </div>
+
+      <div class="stage-bridge stage-bridge--india" id="stage-bridge-india" aria-hidden="true">
+        <div class="stage-bridge__inner">
+          <span class="stage-bridge__tag stage-bridge__tag--from stage-bridge__tag--usa">#2 USA &middot; 5,439 MtCO&#8322;e</span>
+          <div class="stage-bridge__track">
+            <svg class="stage-bridge__svg" viewBox="0 0 400 72" preserveAspectRatio="none">
+              <path class="stage-bridge__arc-bg" d="M 16 56 Q 200 -10 384 56" fill="none" stroke="rgba(31,63,34,0.22)" stroke-width="3" stroke-dasharray="6 6"/>
+              <path class="stage-bridge__arc" d="M 16 56 Q 200 -10 384 56" fill="none" stroke="#c96b00" stroke-width="4" stroke-linecap="round"/>
+              <circle class="stage-bridge__dot" cx="16" cy="56" r="7" fill="#d9480f" stroke="#f4efe3" stroke-width="2.5"/>
+            </svg>
+            <span class="stage-bridge__caption">Across the globe to #3</span>
+          </div>
+          <span class="stage-bridge__tag stage-bridge__tag--to stage-bridge__tag--india">#3 India &middot; 3,979 MtCO&#8322;e</span>
+        </div>
+      </div>
+
+      <div class="globe-stage globe-stage--india" id="india-stage" aria-labelledby="india-title">
+        <div class="climate-bg climate-bg--india" aria-hidden="true">
+          <div class="climate-bg__glow"></div>
+          <div class="climate-bg__haze climate-bg__haze--1"></div>
+          <div class="climate-bg__haze climate-bg__haze--2"></div>
+          <div class="climate-bg__embers"></div>
+        </div>
+        <div class="china-spotlight india-spotlight">
+          <div class="china-spotlight__rule" aria-hidden="true"></div>
+          <p class="china-spotlight__kicker">#3 Global Emitter</p>
+          <div class="spotlight-heading">
+            <svg class="country-flag" viewBox="0 0 60 40" aria-hidden="true" focusable="false">
+              <rect width="60" height="13.33" y="0" fill="#ff9933"/>
+              <rect width="60" height="13.34" y="13.33" fill="#ffffff"/>
+              <rect width="60" height="13.33" y="26.67" fill="#138808"/>
+              <g transform="translate(30 20)" stroke="#000080" fill="none">
+                <circle r="4.6" stroke-width="1"/>
+                <circle r="0.9" fill="#000080" stroke="none"/>
+                <g stroke-width="0.6">
+                  <line y1="-4.4" y2="4.4"/><line x1="-4.4" x2="4.4"/>
+                  <line x1="-3.1" y1="-3.1" x2="3.1" y2="3.1"/><line x1="3.1" y1="-3.1" x2="-3.1" y2="3.1"/>
+                  <line x1="-1.7" y1="-4.1" x2="1.7" y2="4.1"/><line x1="1.7" y1="-4.1" x2="-1.7" y2="4.1"/>
+                  <line x1="-4.1" y1="-1.7" x2="4.1" y2="1.7"/><line x1="4.1" y1="-1.7" x2="-4.1" y2="1.7"/>
+                </g>
+              </g>
+            </svg>
+            <h2 id="india-title" class="china-spotlight__title india-spotlight__title">India</h2>
+          </div>
+          <p class="china-spotlight__desc">
+            Has the world&rsquo;s <strong>third highest carbon footprint</strong> &mdash;
+            <strong>3,979 MtCO&#8322;e</strong> (7.8% of all global emissions),
+            more than Brazil and Indonesia combined.
+          </p>
+          <div class="china-spotlight__actions">
+            <a href="#top-emitters" class="china-spotlight__link">See how India compares <span aria-hidden="true">&darr;</span></a>
+            <button type="button" id="focus-india" class="china-spotlight__btn focus-country-btn">Center on India</button>
+          </div>
+          <p class="globe-intro" id="india-globe-help">Drag, use the arrow buttons or arrow keys to rotate; use the zoom buttons or plus/minus keys to zoom. Bigger, redder dots mean higher emissions.</p>
+        </div>
+
+        <div class="globe-wrap" id="india-globe-wrap">
+          <canvas id="india-globe" class="globe-canvas" tabindex="0" role="img" aria-label="Interactive 3D globe of 2023 greenhouse gas emissions by country, focused on India. Use arrow keys to rotate and plus and minus to zoom. A data table is available below." aria-describedby="india-globe-help"></canvas>
+          <div class="globe-rotate" role="group" aria-label="Rotate India globe">
+            <button type="button" class="rot-up" aria-label="Rotate up">&uarr;</button>
+            <button type="button" class="rot-left" aria-label="Rotate left">&larr;</button>
+            <button type="button" class="rot-right" aria-label="Rotate right">&rarr;</button>
+            <button type="button" class="rot-down" aria-label="Rotate down">&darr;</button>
+          </div>
+          <div class="globe-controls" role="group" aria-label="India globe view and zoom">
+            <button type="button" id="india-view-toggle" class="globe-view-btn" aria-pressed="false">Full globe</button>
+            <button type="button" class="zoom-in" aria-label="Zoom in">+</button>
+            <button type="button" class="zoom-out" aria-label="Zoom out">&minus;</button>
+          </div>
+          <div class="globe-tip" id="india-globe-tip" role="status" hidden></div>
+        </div>
+      </div>
+
+      <div class="globe-content">
+        <div class="legend" aria-hidden="true">
+          <span>Lower</span><span class="legend__bar"></span><span>Higher emissions</span><span class="legend__neg"><i></i>Net negative</span>
+        </div>
+
+        <div class="panels-grid">
+          <aside class="panel panel--right flip-card" id="top-emitters" tabindex="0" role="button" aria-pressed="false" aria-labelledby="top-title">
+            <div class="flip-card__inner">
+              <div class="flip-card__face flip-card__front">
+                <h3 id="top-title">Highest carbon footprints, 2023</h3>
+                <p class="flip-card__sub">China, United States &amp; India</p>
+                <span class="flip-card__cta">CLICK ME</span>
+              </div>
+              <div class="flip-card__face flip-card__back">
+                <h3 class="flip-card__back-title">Highest carbon footprints, 2023</h3>
+                <div class="bars" id="bars" role="list"></div>
+                <div class="ratio" id="ratio">
+                  <p class="ratio__big" aria-hidden="true"><span id="ratio-num">1.0</span>&times;</p>
+                  <p class="ratio__text" id="ratio-text">China&rsquo;s emissions are 2.4 times larger than the United States&rsquo;.</p>
+                </div>
+                <p class="panel__note"><svg class="icon icon--sm" aria-hidden="true" focusable="false"><use href="#leaf-icon"/></svg> MtCO&#8322;e, total greenhouse gases incl. land use</p>
+                <span class="flip-card__back-hint">Click to flip back</span>
+              </div>
+            </div>
+          </aside>
+
+          <aside class="panel panel--green flip-card" tabindex="0" role="button" aria-pressed="false" aria-labelledby="neg-title">
+            <div class="flip-card__inner">
+              <div class="flip-card__face flip-card__front">
+                <h3 id="neg-title">Net-negative &amp; zero emitters, 2023</h3>
+                <p class="flip-card__sub">Countries absorbing more than they emit</p>
+                <span class="flip-card__cta">CLICK ME</span>
+              </div>
+              <div class="flip-card__face flip-card__back">
+                <h3 class="flip-card__back-title">Net-negative &amp; zero emitters, 2023</h3>
+                <ul class="neg-list" id="neg-list"></ul>
+                <p class="panel__note" id="neg-note"></p>
+                <span class="flip-card__back-hint">Click to flip back</span>
+              </div>
+            </div>
+          </aside>
+
+          <aside class="panel panel--left flip-card" tabindex="0" role="button" aria-pressed="false" aria-labelledby="sdg-card-title">
+            <div class="flip-card__inner">
+              <div class="flip-card__face flip-card__front">
+                <div class="panel__row"><svg class="icon" aria-hidden="true" focusable="false"><use href="#leaf-icon"/></svg>
+                <h3 id="sdg-card-title">What is the UN Sustainable Development Goal 13 &ndash; Climate Change?</h3></div>
+                <span class="flip-card__cta">CLICK ME</span>
+              </div>
+              <div class="flip-card__face flip-card__back">
+                <h3 class="flip-card__back-title">UN Goal 13 &ndash; Climate Action</h3>
+                <p class="flip-card__sdg-text">This calls for urgent action to combat climate change and its impacts. It focuses on building resilience for climate hazards, strengthening national policies and improving education.</p>
+                <span class="flip-card__back-hint">Click to flip back</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <section class="data-table" aria-labelledby="table-title">
+          <h3 id="table-title">Every country&rsquo;s emissions, 2023</h3>
+          <div class="data-table__tools">
+            <label for="table-search" class="sr-only">Search countries</label>
+            <input type="search" id="table-search" placeholder="Search for a country&hellip;" autocomplete="off">
+            <p class="data-table__count" id="table-count" role="status" aria-live="polite"></p>
+          </div>
+          <div class="data-table__scroll" tabindex="0" role="region" aria-label="Emissions data table, scrollable">
+            <table id="data-table">
+              <caption class="sr-only">Total greenhouse gas emissions including land use, 2023, in MtCO2e. Sortable by column.</caption>
+              <thead><tr>
+                <th scope="col" class="c-rank" aria-sort="ascending"><button type="button" data-sort="rank">#</button></th>
+                <th scope="col" class="c-name"><button type="button" data-sort="name">Country</button></th>
+                <th scope="col" class="c-bar"><span class="sr-only">Comparison bar</span></th>
+                <th scope="col" class="c-val"><button type="button" data-sort="v">MtCO&#8322;e</button></th>
+                <th scope="col" class="c-share"><button type="button" data-sort="v">% of world</button></th>
+              </tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+        <p class="globe-source">Total greenhouse gases incl. land use (MtCO&#8322;e), 2023. Source: Climate Watch. Dot positions are approximate country centres.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" aria-labelledby="help-title">
+    <h2 id="help-title" class="footer__question">So how can <span class="footer__you">YOU</span> help?</h2>
+    <ul class="footer__tips">
+      <li class="tip"><svg class="tip__icon" aria-hidden="true" focusable="false" viewBox="0 0 256 256" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M96,208a8,8,0,0,1-8,8H40a24,24,0,0,1-20.77-36l28-48.3-13.82-8A8,8,0,0,1,35.33,109l32.77-8.77a8,8,0,0,1,9.8,5.66l8.79,32.77a8,8,0,0,1-11.73,9l-13.88-8L33.11,188A8,8,0,0,0,40,200H88A8,8,0,0,1,96,208ZM128,32a7.85,7.85,0,0,1,6.92,4l28,48.3-13.82,8A8,8,0,0,0,151,106.92l32.78,8.79a8.23,8.23,0,0,0,2.07.27,8,8,0,0,0,7.72-5.93l8.79-32.79a8,8,0,0,0-11.72-9l-13.89,8L148.77,28a24,24,0,0,0-41.54,0L84.07,68a8,8,0,0,0,13.85,8l23.16-40A7.85,7.85,0,0,1,128,32ZM236.73,180l-23.14-40a8,8,0,0,0-13.84,8l23.14,40A8,8,0,0,1,216,200H160V184a8,8,0,0,0-13.66-5.66l-24,24a8,8,0,0,0,0,11.32l24,24A8,8,0,0,0,160,232V216h56a24,24,0,0,0,20.77-36Z"/></svg><span class="tip__text">Recycle</span></li>
+      <li class="tip"><svg class="tip__icon" aria-hidden="true" focusable="false" viewBox="0 0 256 256" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M204,108a51.82,51.82,0,0,0-15.13,2.25L168.89,76H192a4,4,0,0,1,4,4,12,12,0,0,0,24,0,28,28,0,0,0-28-28H148a12,12,0,0,0-10.37,18l8.14,14H109.56L94.37,58A12,12,0,0,0,84,52H52a12,12,0,0,0,0,24H77.11L88.18,95,74,112.89a52.17,52.17,0,1,0,18.8,14.92l8.37-10.57L118,146.05A12,12,0,1,0,138.7,134L123.56,108h36.21l8.39,14.38A52,52,0,1,0,204,108ZM80,160a28,28,0,1,1-21.71-27.28l-15.7,19.83a12,12,0,0,0,18.82,14.9l15.7-19.83A27.84,27.84,0,0,1,80,160Zm124,28a28,28,0,0,1-23.11-43.79l12.74,21.84A12,12,0,0,0,214.37,154l-12.75-21.84c.79-.07,1.58-.11,2.38-.11a28,28,0,0,1,0,56Z"/></svg><span class="tip__text">Walk don&rsquo;t use cars</span></li>
+      <li class="tip"><svg class="tip__icon" aria-hidden="true" focusable="false" viewBox="0 0 256 256" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><circle cx="128" cy="128" r="58" fill="none" stroke="currentColor" stroke-width="16"/><circle cx="128" cy="128" r="32"/><g fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M24 48v40a20 20 0 0 0 20 20 20 20 0 0 0 20-20V48"/><path d="M44 48v160"/></g><path d="M232 208V64c-20 0-36 28-36 60 0 18 10 30 24 30h12z" fill="currentColor" transform="translate(-4 0)" opacity="0"/><ellipse cx="220" cy="84" rx="20" ry="36"/><rect x="212" y="110" width="16" height="98" rx="8"/></svg><span class="tip__text">Eat less meat</span></li>
+      <li class="tip"><svg class="tip__icon" aria-hidden="true" focusable="false" viewBox="0 0 256 256" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M239.89,198.12l-14.26-120a16,16,0,0,0-16-14.12H176a48,48,0,0,0-96,0H46.33a16,16,0,0,0-16,14.12l-14.26,120A16,16,0,0,0,20,210.6a16.13,16.13,0,0,0,12,5.4H223.92A16.13,16.13,0,0,0,236,210.6,16,16,0,0,0,239.89,198.12ZM96,104a8,8,0,0,1-16,0V88a8,8,0,0,1,16,0Zm32-72a32,32,0,0,1,32,32H96A32,32,0,0,1,128,32Zm48,72a8,8,0,0,1-16,0V88a8,8,0,0,1,16,0Z"/><g transform="translate(88 100) scale(.5)"><path d="M223.45,40.07a8,8,0,0,0-7.52-7.52C139.8,28.08,78.82,51,52.82,94a87.09,87.09,0,0,0-12.76,49A101.72,101.72,0,0,0,46.7,175.2a4,4,0,0,0,6.61,1.43l85-86.3a8,8,0,0,1,11.32,11.32L56.74,195.94,42.55,210.13a8.2,8.2,0,0,0-.6,11.1,8,8,0,0,0,11.71.43l16.79-16.79c14.14,6.84,28.41,10.57,42.56,11.07q1.67.06,3.33.06A86.93,86.93,0,0,0,162,203.18C205,177.18,227.93,116.21,223.45,40.07Z" fill="#336838"/></g></svg><span class="tip__text">Buy second hand</span></li>
+    </ul>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/motion@11.15.0/dist/motion.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+  <script src="data.js"></script>
+  <script src="earth-map.js"></script>
+  <script src="globe.js"></script>
+  <script src="panels.js"></script>
+  <script src="script.js"></script>
+  <script src="scroll.js"></script>
+  <script src="typewriter.js"></script>
+</body>
+</html>
